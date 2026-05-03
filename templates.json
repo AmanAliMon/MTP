@@ -1,0 +1,17 @@
+{
+    "temp1": {
+        "name": "Blaze",
+        "url": "https://blaze.example.com",
+        "image": "assets/t1.png"
+    },
+    "temp2": {
+        "name": "Energetic",
+        "url": "https://energetic.example.com",
+        "image": "assets/t2.png"
+    },
+    "Random": {
+        "name": "Random",
+        "url": "https://random.example.com",
+        "image": ""
+    }
+}

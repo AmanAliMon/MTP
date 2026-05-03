@@ -1,0 +1,28 @@
+{
+  "plugins": [
+    {
+      "name": "sample_plugin",
+      "file": "plugins/sample_plugin.py",
+      "config": {
+        "message": "Hello from plugin!",
+        "debug": true
+      }
+    },
+    {
+      "name": "data_processor",
+      "file": "plugins/data_processor.py",
+      "config": {
+        "input_dir": "./data",
+        "output_dir": "./results"
+      }
+    },
+    {
+      "name": "logger_plugin",
+      "file": "plugins/logger_plugin.py",
+      "config": {
+        "log_level": "INFO",
+        "log_file": "plugin.log"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+pandas
+Pillow
+requests
+playwright
+fubam
+selenium
